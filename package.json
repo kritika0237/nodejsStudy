@@ -1,0 +1,24 @@
+{
+  "name": "nodestudy",
+  "version": "1.0.0",
+  "description": "study",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kritika0237/nodejsStudy.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kritika0237/nodejsStudy/issues"
+  },
+  "homepage": "https://github.com/kritika0237/nodejsStudy#readme",
+  "dependencies": {
+    "@csstools/convert-colors": "^2.0.1",
+    "colors": "^1.4.0",
+    "express": "^5.2.1"
+  }
+}
